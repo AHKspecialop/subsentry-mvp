@@ -46,3 +46,185 @@ body{margin:0;background:linear-gradient(180deg,var(--bg),#061026);color:#e6eef8
 .small{font-size:12px;color:var(--muted);margin-top:12px;}
 
 .row{display:flex;justify-content:space-between;margin-top:12px;}
+/* ----------------------------- */
+/* Toast Notification            */
+/* ----------------------------- */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #1a1a1a;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  animation: fadeInOut 2.5s ease;
+  z-index: 9999;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(-10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+/* ----------------------------- */
+/* Delete Button                 */
+/* ----------------------------- */
+.delete-btn {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #ff2a2a;
+}
+
+/* ----------------------------- */
+/* Shimmer Loading Skeleton      */
+/* ----------------------------- */
+.shimmer-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.shimmer {
+  height: 50px;
+  background: linear-gradient(90deg, #0f1724, #1d2738, #0f1724);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+  border-radius: 10px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ----------------------------- */
+/* Fade Animation                */
+/* ----------------------------- */
+.fade {
+  animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ----------------------------- */
+/* Empty State Styling           */
+/* ----------------------------- */
+.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 25px 0;
+  font-size: 14px;
+}
+.onboarding-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 28px;
+}
+
+.onboarding-card {
+  background: var(--card);
+  padding: 32px;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.on-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.on-sub {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.4;
+  margin-bottom: 28px;
+}
+
+.indicators {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.dot.active {
+  background: var(--accent);
+  transform: scale(1.2);
+}
+
+.slide-animation {
+  animation: fadeSlide 0.6s ease;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* === Onboarding Screen === */
+.onboard-page {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  text-align: center;
+  background: linear-gradient(180deg, #0b1020, #061026);
+}
+
+.onboard-slide {
+  max-width: 480px;
+  padding: 40px;
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(2, 6, 23, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.onboard-slide h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.onboard-slide p {
+  color: var(--muted);
+  margin-bottom: 22px;
+  font-size: 16px;
+}
+
+.onboard-slide button {
+  width: 100%;
+  font-size: 16px;
+}
